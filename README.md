@@ -26,7 +26,7 @@ New-Item -ItemType SymbolicLink -Path (Join-Path $globalSkills 'delegate-local-w
   -Target (Resolve-Path 'skills/delegate-local-work').Path
 ```
 
-Windows directory symlinks may require Developer Mode or an elevated shell. If the skill is already installed, move the existing copy out of the global skills directories before linking. Install the link in the environment where the parent agent runs. Windows and WSL have separate home directories.
+Windows directory symlinks may require Developer Mode or an elevated shell. For a local checkout, use `-ItemType Junction` in the same command if symlinks require administrator privileges. If the skill is already installed, move the existing copy out of the global skills directories before linking. Install the link in the environment where the parent agent runs. Windows and WSL have separate home directories.
 
 ## Add or update a skill
 
