@@ -1,4 +1,4 @@
-# juanpaez22-skills
+# skills
 
 A public, version-controlled collection of reusable agent skills. Each skill lives in `skills/<name>/` and starts with a `SKILL.md`. Keep skills tied to one project in that project's `.agents/skills/` directory. See [AGENTS.md](AGENTS.md) for what belongs in this public repository.
 
@@ -9,8 +9,8 @@ Clone once, then link each skill you want into your global Codex skills director
 **macOS, Linux, or WSL**
 
 ```sh
-git clone https://github.com/juanpaez22/juanpaez22-skills.git
-cd juanpaez22-skills
+git clone https://github.com/juanpaez22/skills.git
+cd skills
 mkdir -p "$HOME/.agents/skills"
 ln -s "$PWD/skills/delegate-local-work" "$HOME/.agents/skills/delegate-local-work"
 ```
@@ -18,8 +18,8 @@ ln -s "$PWD/skills/delegate-local-work" "$HOME/.agents/skills/delegate-local-wor
 **Windows PowerShell**
 
 ```powershell
-git clone https://github.com/juanpaez22/juanpaez22-skills.git
-Set-Location juanpaez22-skills
+git clone https://github.com/juanpaez22/skills.git
+Set-Location skills
 $globalSkills = Join-Path $HOME '.agents/skills'
 New-Item -ItemType Directory -Force -Path $globalSkills | Out-Null
 New-Item -ItemType SymbolicLink -Path (Join-Path $globalSkills 'delegate-local-work') `
